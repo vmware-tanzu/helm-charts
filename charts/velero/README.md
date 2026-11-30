@@ -6,7 +6,7 @@ Velero has two main components: a CLI, and a server-side Kubernetes deployment.
 
 ## Installing the Velero CLI
 
-See the different options for installing the [Velero CLI](https://velero.io/docs/v1.13/basic-install/#install-the-cli).
+See the different options for installing the [Velero CLI](https://velero.io/docs/v1.19/basic-install/#install-the-cli).
 
 ## Installing the Velero server
 
@@ -16,7 +16,7 @@ Kubernetes v1.16+, because this helm chart uses CustomResourceDefinition `apiext
 
 ### Velero version
 
-This helm chart installs Velero version v1.18 https://velero.io/docs/v1.18/. See the [#Upgrading](#upgrading) section for information on how to upgrade from other versions.
+This helm chart installs Velero version v1.19 https://velero.io/docs/v1.19/. See the [#Upgrading](#upgrading) section for information on how to upgrade from other versions.
 
 ### Provider credentials
 
@@ -30,7 +30,7 @@ When using the Azure plug-in, requests and limits must be set. See https://githu
 
 The default configuration values for this chart are listed in values.yaml.
 
-See Velero's full [official documentation](https://velero.io/docs/v1.13/basic-install/). More specifically, find your provider in the Velero list of [supported providers](https://velero.io/docs/v1.13/supported-providers/) for specific configuration information and examples.
+See Velero's full [official documentation](https://velero.io/docs/v1.19/basic-install/). More specifically, find your provider in the Velero list of [supported providers](https://velero.io/docs/v1.19/supported-providers/) for specific configuration information and examples.
 
 #### Set up Helm
 
@@ -199,11 +199,13 @@ configuration:
     latestJobsCount: 3
 ```
 
-Note: The legacy parameters (`--maintenance-job-cpu-request`, `--maintenance-job-mem-request`, `--maintenance-job-cpu-limit`, `--maintenance-job-mem-limit`) are deprecated in Velero v1.15 and will be removed in v1.17.
-
 For more information, see the [Velero Repository Maintenance documentation](https://velero.io/docs/main/repository-maintenance/).
 
 ## Upgrading Velero
+
+### Upgrading to v1.19
+
+The [instructions found here](https://velero.io/docs/v1.19/upgrade-to-1.19/) will assist you in upgrading from version v1.18.x to v1.19.
 
 ### Upgrading to v1.18
 
