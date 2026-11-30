@@ -6,7 +6,7 @@ Velero has two main components: a CLI, and a server-side Kubernetes deployment.
 
 ## Installing the Velero CLI
 
-See the different options for installing the [Velero CLI](https://velero.io/docs/v1.13/basic-install/#install-the-cli).
+See the different options for installing the [Velero CLI](https://velero.io/docs/v1.19/basic-install/#install-the-cli).
 
 ## Installing the Velero server
 
@@ -30,7 +30,7 @@ When using the Azure plug-in, requests and limits must be set. See https://githu
 
 The default configuration values for this chart are listed in values.yaml.
 
-See Velero's full [official documentation](https://velero.io/docs/v1.13/basic-install/). More specifically, find your provider in the Velero list of [supported providers](https://velero.io/docs/v1.13/supported-providers/) for specific configuration information and examples.
+See Velero's full [official documentation](https://velero.io/docs/v1.19/basic-install/). More specifically, find your provider in the Velero list of [supported providers](https://velero.io/docs/v1.19/supported-providers/) for specific configuration information and examples.
 
 #### Set up Helm
 
