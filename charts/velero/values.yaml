@@ -811,7 +811,7 @@ schedules: {}
 #       velero.io/plugin-config: ""
 #       velero.io/pod-volume-restore: RestoreItemAction
 #     data:
-#       image: velero/velero:v1.17.1
+#       image: velero/velero:v1.19.0
 #       cpuRequest: 200m
 #       memRequest: 128Mi
 #       cpuLimit: 200m

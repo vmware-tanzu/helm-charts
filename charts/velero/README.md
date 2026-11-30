@@ -199,8 +199,6 @@ configuration:
     latestJobsCount: 3
 ```
 
-Note: The legacy parameters (`--maintenance-job-cpu-request`, `--maintenance-job-mem-request`, `--maintenance-job-cpu-limit`, `--maintenance-job-mem-limit`) are deprecated in Velero v1.15 and will be removed in v1.17.
-
 For more information, see the [Velero Repository Maintenance documentation](https://velero.io/docs/main/repository-maintenance/).
 
 ## Upgrading Velero
