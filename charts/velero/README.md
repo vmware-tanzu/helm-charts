@@ -1,3 +1,8 @@
+> [!CAUTION]
+> # The Velero Helm chart has migrated to [velero-io/helm-chart](https://github.com/velero-io/helm-chart)
+>
+> **Please visit that repository to report issues and submit pull requests.**
+
 # Velero
 
 Velero is an open source tool to safely backup and restore, perform disaster recovery, and migrate Kubernetes cluster resources and persistent volumes.
