@@ -4,6 +4,8 @@ about: Tell us about a problem you are experiencing
 
 ---
 
+> **Velero Helm chart users:** This chart has migrated to [velero-io/helm-chart](https://github.com/velero-io/helm-chart). Please report Velero chart bugs and feature requests in the [new issue tracker](https://github.com/velero-io/helm-chart/issues).
+
 **What steps did you take and what happened:**
 [A clear and concise description of what the bug is, and what commands you ran.)
 

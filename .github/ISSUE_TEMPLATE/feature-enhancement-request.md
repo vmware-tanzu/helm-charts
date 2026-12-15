@@ -4,6 +4,8 @@ about: Suggest an idea for this project
 
 ---
 
+> **Velero Helm chart users:** This chart has migrated to [velero-io/helm-chart](https://github.com/velero-io/helm-chart). Please report Velero chart bugs and feature requests in the [new issue tracker](https://github.com/velero-io/helm-chart/issues).
+
 **Describe the problem/challenge you have**
 [A description of the current limitation/problem/challenge that you are experiencing.]
 
